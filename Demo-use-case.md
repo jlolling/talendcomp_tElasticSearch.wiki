@@ -29,3 +29,7 @@ We setup 2 columns (number and name) and configure the row generator to use a se
 ### Setup the json output
 The tJSONDocOpen component creates a new empty json object.
 The tJSONDocOutput creates fills the current empty json object with the 2 attributes from the flow.
+![tJSONDocOutput settings](https://github.com/jlolling/talendcomp_tElasticsearch/blob/master/doc/tElasticSearchIndexOutput_demo_job_jsondoc_settings.png)
+### Setup the output for the Elastic Search component
+The elastic search component has only 2 fix columns.
+We have to provide the values for it. To do that we use a tMap.
