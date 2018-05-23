@@ -1,5 +1,5 @@
 This is a demonstration job which creates ids and names and fill with it the index.
-First of all create an index:
+## First of all create an index:
 `PUT http://your_host:9200/test`
 ```javascript
 {
@@ -20,4 +20,5 @@ First of all create an index:
   }
 }
 ```
-![Camunda workflow with external tasks](https://github.com/jlolling/talendcomp_tCamundaExtTask/blob/master/doc/camunda_workflow.png)
+## Now let us create a small demo job to fill this index:
+![Demo Job design](https://github.com/jlolling/talendcomp_tElasticsearch/tree/master/doc/tElasticSearchIndexOutput_demo_job_design.png)
