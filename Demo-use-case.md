@@ -9,7 +9,7 @@ This is a demonstration job which creates ids and names and fill with it the ind
   "mappings": {
     "test_type": {
       "properties": {
-        "key": {
+        "number": {
           "type": "long"
         },
         "name": {
