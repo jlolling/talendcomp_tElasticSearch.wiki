@@ -38,3 +38,4 @@ We have to provide the values for it. To do that we use a tMap.
 This component needs to know: the name of the index, the name of the document type (see mapping) and the hosts.
 In the advanced settings you can setup the batch size - used to setup the bulk request size.
 ![tElasticSearchIndexOutput settings](https://github.com/jlolling/talendcomp_tElasticsearch/blob/master/doc/tElasticSearchIndexOutput_demo_job_basic_settings.png)
+Hint: When added to the job, the component has only on the output side columns. Move them with the schema editor to the left side.
