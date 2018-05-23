@@ -23,4 +23,9 @@ This is a demonstration job which creates ids and names and fill with it the ind
 ## Now let us create a small demo job to fill this index:
 ![Demo Job design](https://github.com/jlolling/talendcomp_tElasticsearch/blob/master/doc/tElasticSearchIndexOutput_demo_job_design.png)
 
-### Settings for the row generator
+### Setup the row generator
+We setup 2 columns (number and name) and configure the row generator to use a sequence for the number field and a String random (e.g. using first name).
+![Row generator settings](https://github.com/jlolling/talendcomp_tElasticsearch/blob/master/doc/tElasticSearchIndexOutput_demo_job_row_gen_settings.png)
+### Setup the json output
+The tJSONDocOpen component creates a new empty json object.
+The tJSONDocOutput creates fills the current empty json object with the 2 attributes from the flow.
