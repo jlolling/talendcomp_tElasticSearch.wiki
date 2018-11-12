@@ -1,4 +1,4 @@
-This is a demonstration job which creates ids and names and fill with it the index.
+This is a demonstration job which creates ids and names and fill the index with it.
 ## First of all create an index:
 `PUT http://your_host:9200/test`
 Payload to create a mapping named test_type (later referenced as object type).
