@@ -1,7 +1,7 @@
 # Talend component tElasticSearchIndexOutput
 The purpose is to fill a ElasticSearch index with upsert bulk requests.
 The component currently focus on json documents.
-The component takes 2 columns
+The component incoming flow expects 2 columns
 * key this is the actual id of the document
 * json this is the document to index
 
